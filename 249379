@@ -1,0 +1,10 @@
+print("Welcome to place the rabbit")
+rabbit=[['🥕','🥕','🥕'],['🥕','🥕','🥕'],['🥕','🥕','🥕']]
+print(f"{rabbit[0]}\n{rabbit[1]}\n{rabbit[2]}")
+print("Where should the rabbit go?🐇")
+question=input("please choose a row and a column")
+row=int(question[0])
+column=int(question[1])
+rabbit[row-1][column-1]="🐇"
+print("Success....")
+print(f"{rabbit[0]}\n{rabbit[1]}\n{rabbit[2]}")
